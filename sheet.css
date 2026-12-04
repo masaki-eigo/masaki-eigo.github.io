@@ -1,57 +1,57 @@
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { font-family: 'Noto Sans JP', 'Noto Sans CJK JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; color: #1F3354; background: #F4EFE7; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 12.5px; line-height: 1.6; }
+body { font-family: 'Noto Sans JP', 'Noto Sans CJK JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; color: #223029; background: #F1F8F3; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 12.5px; line-height: 1.6; }
 .page { width: 210mm; min-height: 297mm; padding: 9mm 12mm 7mm; margin: 0 auto; }
-.hero { background: #1F3A5F; color: #fff; border-radius: 16px; padding: 14px 22px 12px; }
-.badge { display: inline-block; background: #D9581F; color: #fff; font-weight: 700; font-size: 12px; padding: 3px 12px; border-radius: 999px; }
+.hero { background: #054730; color: #fff; border-radius: 16px; padding: 14px 22px 12px; }
+.badge { display: inline-block; background: #00895D; color: #fff; font-weight: 700; font-size: 12px; padding: 3px 12px; border-radius: 999px; }
 .hero h1 { font-size: 25px; line-height: 1.3; margin: 6px 0 2px; font-weight: 900; }
-.hero h1 em { color: #FFB38A; font-style: normal; }
-.hero p { margin: 0; color: #D6DEEB; font-size: 13px; }
+.hero h1 em { color: #EFC262; font-style: normal; }
+.hero p { margin: 0; color: #CDE5D7; font-size: 13px; }
 h2 { font-size: 15px; margin: 11px 0 6px; display: flex; align-items: center; gap: 8px; font-weight: 800; }
-h2::before { content: ''; width: 5px; height: 18px; background: #D9581F; border-radius: 3px; }
-.card { background: #fff; border-radius: 14px; padding: 14px 18px; border: 1px solid #E8DFD2; }
+h2::before { content: ''; width: 5px; height: 18px; background: #00895D; border-radius: 3px; }
+.card { background: #fff; border-radius: 14px; padding: 14px 18px; border: 1px solid #D7EBDF; }
 .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 4px 0 0; position: relative; }
-.flow div { background: #fff; border: 2px solid #D9581F; border-radius: 10px; text-align: center; padding: 6px 0 4px; position: relative; color: #1F3354; }
-.flow div small { display: block; color: #D9581F; font-size: 10px; font-weight: 700; letter-spacing: .06em; }
+.flow div { background: #fff; border: 2px solid #00895D; border-radius: 10px; text-align: center; padding: 6px 0 4px; position: relative; color: #223029; }
+.flow div small { display: block; color: #00895D; font-size: 10px; font-weight: 700; letter-spacing: .06em; }
 .flow div b { font-size: 16px; }
-.flow div.now { background: #D9581F; color: #fff; }
-.flow div.now small { color: #FFE2D2; }
-.flow div.now::after { content: 'いまココ'; position: absolute; top: -11px; right: -6px; background: #1F3A5F; color: #fff; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
-.flow div:not(:last-child)::before { content: '▶'; position: absolute; right: -13px; top: 50%; transform: translateY(-50%); color: #D9581F; font-size: 10px; }
+.flow div.now { background: #00895D; color: #fff; }
+.flow div.now small { color: #E5F5EB; }
+.flow div.now::after { content: 'いまココ'; position: absolute; top: -11px; right: -6px; background: #054730; color: #fff; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
+.flow div:not(:last-child)::before { content: '▶'; position: absolute; right: -13px; top: 50%; transform: translateY(-50%); color: #00895D; font-size: 10px; }
 .about { margin: 8px 0 0; }
 .reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .reasons .card { padding: 8px 12px; }
 .reasons b { display: block; font-size: 13.5px; margin-bottom: 4px; }
-.reasons b span { color: #D9581F; margin-right: 4px; }
-.reasons p { margin: 0; font-size: 11.5px; line-height: 1.5; color: #44546E; }
+.reasons b span { color: #00895D; margin-right: 4px; }
+.reasons p { margin: 0; font-size: 11.5px; line-height: 1.5; color: #505F57; }
 .method { display: flex; flex-direction: column; gap: 6px; }
 .method .card { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: start; padding: 8px 14px; }
-.method .num { font-size: 22px; font-weight: 900; color: #D9581F; line-height: 1; padding-top: 2px; }
+.method .num { font-size: 22px; font-weight: 900; color: #00895D; line-height: 1; padding-top: 2px; }
 .method b { display: block; font-size: 13.5px; margin-bottom: 1px; }
-.method p b { display: inline; font-size: inherit; color: #1F3354; }
-.method p { margin: 0; font-size: 12px; color: #44546E; line-height: 1.55; }
-.method em { color: #D9581F; font-style: normal; font-weight: 700; }
-.ex { display: inline-block; margin-top: 4px; font-family: 'Noto Sans Mono', monospace; background: #F4EFE7; padding: 2px 8px; border-radius: 6px; color: #1F3354; }
-.ex i { color: #D9581F; font-style: normal; }
+.method p b { display: inline; font-size: inherit; color: #223029; }
+.method p { margin: 0; font-size: 12px; color: #505F57; line-height: 1.55; }
+.method em { color: #00895D; font-style: normal; font-weight: 700; }
+.ex { display: inline-block; margin-top: 4px; font-family: 'Noto Sans Mono', monospace; background: #F1F8F3; padding: 2px 8px; border-radius: 6px; color: #223029; }
+.ex i { color: #00895D; font-style: normal; }
 .two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; }
 table.check { width: 100%; border-collapse: collapse; font-size: 11.5px; }
-table.check th, table.check td { border: 1px solid #E8DFD2; padding: 3px 3px; text-align: center; }
-table.check th { background: #1F3A5F; color: #fff; font-weight: 700; }
+table.check th, table.check td { border: 1px solid #D7EBDF; padding: 3px 3px; text-align: center; }
+table.check th { background: #054730; color: #fff; font-weight: 700; }
 table.check td:first-child { text-align: left; padding-left: 8px; }
-table.check td.box::after { content: ''; display: inline-block; width: 11px; height: 11px; border: 1.5px solid #9AA6B8; border-radius: 3px; vertical-align: middle; }
-.goal { background: #1F3A5F; color: #fff; }
-.goal b { color: #FFB38A; display: block; margin-bottom: 4px; }
+table.check td.box::after { content: ''; display: inline-block; width: 11px; height: 11px; border: 1.5px solid #9DB5A8; border-radius: 3px; vertical-align: middle; }
+.goal { background: #054730; color: #fff; }
+.goal b { color: #EFC262; display: block; margin-bottom: 4px; }
 .goal p { margin: 0 0 6px; font-size: 12px; }
-.goal .term { border-top: 1px dashed rgba(255,255,255,.35); padding-top: 8px; font-size: 12px; color: #D6DEEB; margin: 0; }
-.tools { margin: 6px 0 0; font-size: 12px; color: #44546E; }
-.tools a { color: #D9581F; font-weight: 700; }
-.cta { margin-top: 12px; background: #D9581F; color: #fff; border-radius: 14px; padding: 12px 20px; display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
+.goal .term { border-top: 1px dashed rgba(255,255,255,.35); padding-top: 8px; font-size: 12px; color: #CDE5D7; margin: 0; }
+.tools { margin: 6px 0 0; font-size: 12px; color: #505F57; }
+.tools a { color: #00895D; font-weight: 700; }
+.cta { margin-top: 12px; background: #00895D; color: #fff; border-radius: 14px; padding: 12px 20px; display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
 .cta h3 { margin: 0 0 3px; font-size: 16px; font-weight: 900; }
-.cta p { margin: 0; font-size: 11.5px; color: #FFE7DA; }
-.cta a.btn { display: inline-block; background: #fff; color: #D9581F; font-weight: 900; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
-.cta .url { font-size: 10px; color: #FFE7DA; margin-top: 6px; text-align: center; }
-.foot { text-align: center; font-size: 10.5px; color: #8A93A3; margin: 6px 0 0; }
+.cta p { margin: 0; font-size: 11.5px; color: #E5F5EB; }
+.cta a.btn { display: inline-block; background: #fff; color: #00895D; font-weight: 900; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
+.cta .url { font-size: 10px; color: #E5F5EB; margin-top: 6px; text-align: center; }
+.foot { text-align: center; font-size: 10.5px; color: #7F9188; margin: 6px 0 0; }
 @media screen and (max-width: 760px) {
   body { font-size: 15px; }
   .page { width: auto; min-height: 0; padding: 16px; }
